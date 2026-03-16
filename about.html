@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Telangana Caterers</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: var(--bg-ivory);">
+
+  <nav class="navbar scrolled">
+    <div class="logo">TC.</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html" class="active">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="blog.html">Blog & Vlog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ABOUT HERO (TYPEWRITER) -->
+  <section class="section" style="padding-top: 150px; text-align: center; height: 50vh; display: flex; align-items: center; justify-content: center;">
+    <h1 style="font-size: 4rem; color: var(--primary-green); max-width: 1000px; margin: 0 auto; line-height: 1.3;" id="typewriter" data-text="We grew up eating at weddings. Now we run them.">
+      <!-- text injected by main.js -->
+    </h1>
+  </section>
+
+  <!-- PARALLAX STORY -->
+  <section class="parallax-banner" style="height: 50vh;">
+    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Kitchen Crew" class="parallax-bg" style="opacity: 0.8;">
+    <div style="position: absolute; inset: 0; background: rgba(10, 102, 64, 0.7);"></div>
+    <div style="z-index: 1; max-width: 800px; padding: 0 20px;">
+      <h2 style="font-size: 3rem; margin-bottom: 20px;">The Hustle.</h2>
+      <p style="font-size: 1.2rem; line-height: 1.8;">It started with a simple belief: party food shouldn't be boring. We took the unapologetic spice of Telangana, cranked the volume up to 11, and started serving it to people who actually care about what they put in their mouths.</p>
+    </div>
+  </section>
+
+  <!-- VALUES (Staggered Cards) -->
+  <section class="section">
+    <h2 class="section-title">What We Stand For</h2>
+    <div class="grid-3">
+      <div class="card" style="background-color: var(--primary-green); color: white;">
+        <div class="card-content">
+          <h3 style="color: var(--highlight-yellow); font-size: 2rem; margin-bottom: 20px;">01. Pure Spice</h3>
+          <p>We don't dumb down our flavours. If it's supposed to be hot, it's hot. If it needs ghee, we drown it.</p>
+        </div>
+      </div>
+      <div class="card" style="background-color: var(--primary-green); color: white;">
+        <div class="card-content">
+          <h3 style="color: var(--highlight-yellow); font-size: 2rem; margin-bottom: 20px;">02. Iron Discipline</h3>
+          <p>500 guests or 50. Everything arrives on time, piping hot, and served with relentless precision.</p>
+        </div>
+      </div>
+      <div class="card" style="background-color: var(--primary-green); color: white;">
+        <div class="card-content">
+          <h3 style="color: var(--highlight-yellow); font-size: 2rem; margin-bottom: 20px;">03. Telugu Pride</h3>
+          <p>We cook exactly what our grandmothers cooked — just louder, bigger, and with more swag.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM (Grayscale reveal) -->
+  <section class="section">
+    <h2 class="section-title">The Brains. The Brawn.</h2>
+    <div class="grid-3" style="max-width: 900px; margin: 0 auto;">
+      <div class="card team-card">
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Head Chef" class="card-img team-img" style="height: 400px; object-position: top;">
+        <div class="card-content" style="text-align: center;">
+          <h3 style="color: var(--accent-orange); font-size: 1.5rem;">Srinivas Rao</h3>
+          <p>Head of Chaos (Executive Chef)</p>
+        </div>
+      </div>
+      <div class="card team-card">
+        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Ops Head" class="card-img team-img" style="height: 400px; object-position: top;">
+        <div class="card-content" style="text-align: center;">
+          <h3 style="color: var(--accent-orange); font-size: 1.5rem;">Karthik Reddy</h3>
+          <p>Logistics & Firefighter</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <a href="contact.html" class="btn btn-pulse" style="margin-bottom: 20px;">Challenge Us</a>
+    <p>&copy; 2026 Telangana Caterers. Unapologetically Spiced.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
